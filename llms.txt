@@ -1,6 +1,6 @@
 # Vakreceptie
 
-> Vakreceptie is een assistent op je eigen zakelijke WhatsApp-nummer voor installateurs, dakdekkers, aannemers, elektriciens en andere vakbedrijven in Nederland. Hij reageert binnen een minuut, ook 's avonds en in het weekend, stelt de vragen die jij ook zou stellen, zet spoed bovenaan en stuurt jou een complete werkbon. Prijzen en afspraken maak jij, nooit de assistent.
+> Vakreceptie is een assistent op je eigen zakelijke WhatsApp-nummer voor installateurs, dakdekkers, aannemers, elektriciens en andere vakbedrijven in Nederland. Hij kan automatisch reageren, ook buiten werktijd, stelt de vragen die jij ook zou stellen, zet spoed bovenaan en stuurt jou een complete werkbon. Prijzen en afspraken maak jij, nooit de assistent.
 
 Vakreceptie is geen telefoonservice, geen bezoekersregistratie en geen therapie of zorgdienst. Website: https://vakreceptie.nl/ · Contact: info@vakreceptie.nl
 
@@ -37,6 +37,7 @@ De naam wordt ook geschreven als VakReceptie of Vak receptie. Vakreceptie is een
 - [WhatsApp-receptie voor schilders](https://vakreceptie.nl/whatsapp-receptie-voor-schilders/): Een schilder heeft kwasten in de hand, geen telefoon. Vakreceptie beantwoordt appjes op je eigen zakelijke WhatsApp-nummer en vraagt naar binnen of buiten, ruimtes en foto’s.
 - [WhatsApp-receptie voor hoveniers](https://vakreceptie.nl/whatsapp-receptie-voor-hoveniers/): In het voorjaar verdrinkt een hovenier in appjes. Vakreceptie beantwoordt ze op je eigen zakelijke WhatsApp-nummer, vraagt naar tuin en wensen en stuurt jou een werkbon.
 - [WhatsApp-receptie voor schoonmaakbedrijven](https://vakreceptie.nl/whatsapp-receptie-voor-schoonmaakbedrijven/): Een schoonmaakbedrijf werkt op wisselende tijden. Vakreceptie beantwoordt appjes op je eigen zakelijke WhatsApp-nummer en vraagt naar ruimte, vierkante meters en frequentie.
+- [WhatsApp automatisch antwoord, met 8 voorbeelden](https://vakreceptie.nl/whatsapp-automatisch-antwoord/): stappen en kopieerbare teksten voor vakbedrijven in WhatsApp Business.
 - [Tools per vak, met bron](https://vakreceptie.nl/stacks/): welke software vakbedrijven naast elkaar gebruiken voor werkbon, planning en boekhouding, elke stack met openbare bron.
 - [Meerwerkregister](https://meerwerk.vakreceptie.nl/): module voor wijzigingen op lopende bouwprojecten, met prijs, opslag en akkoord via WhatsApp.
 - [Algemene voorwaarden](https://vakreceptie.nl/algemene-voorwaarden/)

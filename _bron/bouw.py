@@ -58,7 +58,7 @@ VB_REGIO = '''<div class="vb"><div class="browser"><i></i><i></i><i></i><span>da
 <h5>Waar we in Leeuwarden mee helpen</h5>
 <p>Platte daken (bitumen en EPDM), dakrenovatie, dakgoten en lekkagedetectie. In wijken als Huizum, Camminghaburen en het centrum kennen we de oudere daken goed.</p>
 <h5>Spoed in Leeuwarden?</h5>
-<p>Stuur een WhatsApp met een foto van de lekkage. U krijgt binnen een minuut antwoord en bij spoed zijn we meestal dezelfde dag ter plaatse.</p>
+<p>Stuur een WhatsApp met een foto van de lekkage. U kunt automatisch antwoord krijgen en bij spoed zijn we meestal dezelfde dag ter plaatse.</p>
 <p style="margin-top:14px"><span style="display:inline-block;background:#25D366;color:#073B1F;font-weight:700;border-radius:8px;padding:9px 14px;font-size:14px">App over uw dak in Leeuwarden</span></p>
 <h5>Ook actief in</h5>
 <p>Drachten · Franeker · Grou · Dokkum</p>
@@ -66,7 +66,7 @@ VB_REGIO = '''<div class="vb"><div class="browser"><i></i><i></i><i></i><span>da
 
 VB_TEKSTEN = '''<div class="vb"><div class="vs">
 <div><div class="tag">Voor</div><h5 style="font-size:20px;margin:6px 0 8px;font-family:var(--display)">Welkom op onze website</h5><p>Wij zijn een allround installatiebedrijf met jarenlange ervaring. Wij leveren kwaliteit en service. Neem gerust contact met ons op voor meer informatie over onze mogelijkheden.</p></div>
-<div><div class="tag ok">Na</div><h5 style="font-size:20px;margin:6px 0 8px;font-family:var(--display)">Cv-storing in Amersfoort? Vandaag nog geholpen.</h5><p>Bakker Installatietechniek repareert en onderhoudt cv-ketels en warmtepompen in Amersfoort, Leusden en Soest. Stuur een foto van je ketel via WhatsApp: je krijgt binnen een minuut antwoord en weet meteen wat het kost om langs te komen.</p></div>
+<div><div class="tag ok">Na</div><h5 style="font-size:20px;margin:6px 0 8px;font-family:var(--display)">Cv-storing in Amersfoort? Vandaag nog geholpen.</h5><p>Bakker Installatietechniek repareert en onderhoudt cv-ketels en warmtepompen in Amersfoort, Leusden en Soest. Stuur een foto van je ketel via WhatsApp: je kunt automatisch antwoord krijgen en weet meteen wat het kost om langs te komen.</p></div>
 </div></div>'''
 
 VB_GBP = '''<div class="vb"><div class="gbp">
@@ -315,7 +315,7 @@ PK = [
       niet=['Eigen toon en openingstijden', 'Opvolging en herinneringen'], vb=VB_START, demo='DEMO',
       vbp='Een aanvraag van een (verzonnen) klant en de werkbon die jij krijgt.'),
  dict(slug='pakketten/basis', key='basis', naam='Basis', sub='De receptie', m=99, s=195, aanvr=200,
-      lead='Nooit meer een aanvraag kwijt. Elke app binnen een minuut beantwoord, met vragen die precies passen bij jouw vak, werkgebied en openingstijden.',
+      lead='Nooit meer een aanvraag kwijt. De assistent kan berichten automatisch beantwoorden, met vragen die passen bij jouw vak, werkgebied en openingstijden.',
       krijgt=['Alles uit Start', 'Vragen ingericht op jouw vak', 'Jouw openingstijden, werkgebied en toon', "Video's en documenten", 'Vaste klanten en leveranciers met rust gelaten', 'Support via WhatsApp', '200 aanvragen per maand'],
       niet=['Offerte-opvolging en reviews'], vb=VB_START, demo='DEMO',
       vbp='Een aanvraag van een (verzonnen) klant en de werkbon die jij krijgt.'),
